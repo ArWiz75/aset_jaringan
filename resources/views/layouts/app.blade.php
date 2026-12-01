@@ -307,13 +307,7 @@
     <aside class="app-sidebar" id="sidebar">
         <div class="sidebar-header">
             <a href="{{ route('dashboard') }}" class="sidebar-brand">
-                <div class="sidebar-logo">
-                    <x-device-icon type="modem" class="w-6 h-6 text-white" />
-                </div>
-                <div>
-                    <div class="sidebar-title">Aset Jaringan</div>
-                    <div class="sidebar-sub">DISKOMINFO</div>
-                </div>
+                <x-app-logo size="md" />
             </a>
         </div>
         <nav class="sidebar-nav">
@@ -376,12 +370,9 @@
             <button class="mobile-toggle" onclick="toggleSidebar()">
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
             </button>
-            <div style="display:flex;align-items:center;gap:0.5rem;">
-                <div class="sidebar-logo" style="width:32px;height:32px;">
-                    <x-device-icon type="modem" class="w-4.5 h-4.5 text-white" />
-                </div>
-                <span style="font-weight:700;font-size:0.85rem;color:#e2e8f0;">Aset Jaringan</span>
-            </div>
+            <a href="{{ route('dashboard') }}" style="text-decoration:none;">
+                <x-app-logo size="sm" />
+            </a>
         </header>
 
         {{-- Toast Notification --}}
